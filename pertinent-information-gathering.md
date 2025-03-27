@@ -1,4 +1,5 @@
 # NEED STATEMENT 1
+### Design and develop a lightweight, compact, and energy-efficient Rope Walking Bot that can autonomously navigate a rope while maintaining stability and balance, ensuring safety, and adapting to varying environmental conditions, fitting within a 2ft×2ft×2ft enclosure, weighing no more than 5 kg, having manufacturing cost under ₹5000 and operating within specified wind speed, temperature, rope diameter, and rope material constraints.
 # IMPORTANCE OF ROPE CLIMBING BOT
 ### A rope-climbing robot is a special kind of robot that can move horizontaly on ropes, cables, . These robots are useful in places that are hard or dangerous for people to reach.
 ### Why Are They Important?
