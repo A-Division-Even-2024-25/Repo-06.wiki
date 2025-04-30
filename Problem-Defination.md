@@ -1,3 +1,4 @@
+# need statements on rope walking bot
 |sno|Questiion|answer|objecties|function|constrains|
 |---|---------|------|---------|--------|----------|
 1 | What should be the dimenstion and size of the bot? | The bot must not exceed 2 cubic feet in dimension |   |   | yes|
