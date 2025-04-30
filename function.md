@@ -11,3 +11,13 @@ TEAM6 | Functions from User Perspective | Functions from Designer perspective
 9 |  |Variable speed control
 
 
+ # concept design
+
+|Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
+|-----------|--------------|-----------|-----------|-----------|----------|
+1 | stabilizing system | acelerometer | gimble | gyroscope | PID controller
+2 | obstacle Detection | ultrasonic sensor | LIDAR | IR sencor | pressue sensor
+3 | navigation and locomotion | two wheels gripping the rope | clamping mechanism with roller | handling trolly with sliding motion | pulley system
+4 | power system | Rechargable li battery | solar powered system | capacitor storage | swappable battery pack
+5 | control system | ESP-32 with wireless control | Ardino +motor drive | Rasberry pi with AI | custom built PCB
+
