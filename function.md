@@ -21,3 +21,4 @@ TEAM6 | Functions from User Perspective | Functions from Designer perspective
 4 | power system | Rechargable li battery | solar powered system | capacitor storage | swappable battery pack
 5 | control system | ESP-32 with wireless control | Ardino +motor drive | Rasberry pi with AI | custom built PCB
 
+# function tree
