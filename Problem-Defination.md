@@ -46,3 +46,4 @@
 
 # final problem defination
 Design and develop a lightweight, compact, and energy-efficient Rope Walking Bot that can autonomously navigate a rope while maintaining stability and balance, ensuring safety, and adapting to varying environmental conditions, fitting within a 2ft×2ft×2ft enclosure, weighing no more than 6 kg, having manufacturing cost under ₹5000 and operating within specified wind speed, temperature, rope diameter, and rope material constraints.
+
