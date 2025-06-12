@@ -10,6 +10,9 @@ TEAM6 | Functions from User Perspective | Functions from Designer perspective
 8 |  | real time alerts
 9 |  |Variable speed control
 
+# morphological chart
+![Screenshot (195)](https://github.com/user-attachments/assets/305f8829-051c-4fc7-a08e-dc53b1002f54)
+
 
  # concept design
 
