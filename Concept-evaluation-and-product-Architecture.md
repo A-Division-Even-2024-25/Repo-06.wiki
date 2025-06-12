@@ -9,4 +9,20 @@ image
 
 # interaction details
 
+Subsystem 1 | Subsystem 2 | Subsystem 3
+-- | -- | --
+Spatial | Yes | Yes
+Data | Yes | No
+Material | Yes | Yes
  
+Subsystem 2 | Subsystem 2 | Subsystem 3
+Spatial | Yes | Yes
+Data | Yes | No
+Material | Yes | Yes
+ 
+Subsystem 3 | Subsystem 1 | Subsystem 2
+Spatial | Yes | Yes
+Data | No | No
+Material | Yes | Yes
+
+
