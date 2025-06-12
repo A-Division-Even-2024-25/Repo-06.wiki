@@ -22,3 +22,4 @@ TEAM6 | Functions from User Perspective | Functions from Designer perspective
 5 | control system | ESP-32 with wireless control | Ardino +motor drive | Rasberry pi with AI | custom built PCB
 
 # function tree
+![function tree](https://github.com/user-attachments/assets/27555532-4bb0-4591-9211-bb69893a33e6)
