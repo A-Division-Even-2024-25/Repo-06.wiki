@@ -1,5 +1,6 @@
 # function clustering
-image 
+![Screenshot (196)](https://github.com/user-attachments/assets/0cc5169a-8be2-48e4-af9b-cbf9da42403b)
+
 # Interaction between subsystem 
 |SL. No. | Subsystem |
 |--------|-----------|
