@@ -51,3 +51,6 @@ Can reduce speed via PWM control or software
 
 Conclusion:
 The 60 RPM motor is suitable in terms of torque and can be used effectively. Use PWM or code-based speed control to regulate its motion for precision.
+
+## Flow Chart
+![ChatGPT Image Jun 18, 2025, 05_07_37 PM](https://github.com/user-attachments/assets/77a18484-7c3c-4064-955d-8493d0a9a773)
