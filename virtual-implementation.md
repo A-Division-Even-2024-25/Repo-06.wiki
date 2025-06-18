@@ -16,6 +16,9 @@
 ![Screenshot (203)](https://github.com/user-attachments/assets/09a9b840-5fec-4a58-aa72-6096a62d44cb)
 ## circuit diagram
 ![WhatsApp Image 2025-06-17 at 16 00 19_a8fa6b4d](https://github.com/user-attachments/assets/bab307c9-6b67-4639-9674-06e36dda481f)
+
+## motor calculations
+![WhatsApp Image 2025-06-18 at 16 29 40_8e45ca5e](https://github.com/user-attachments/assets/14fde530-d9f5-4545-9ab8-ed802e23822c)
 Step 1: Calculate Weight Force
 Formula: F = m × g
 Given: m = 1.043 kg, g = 9.81 m/s²
@@ -48,5 +51,3 @@ Can reduce speed via PWM control or software
 
 Conclusion:
 The 60 RPM motor is suitable in terms of torque and can be used effectively. Use PWM or code-based speed control to regulate its motion for precision.
-## motor calculations
-![WhatsApp Image 2025-06-18 at 16 29 40_8e45ca5e](https://github.com/user-attachments/assets/14fde530-d9f5-4545-9ab8-ed802e23822c)
