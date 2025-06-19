@@ -19,6 +19,9 @@
 
 ## motor calculations
 ![WhatsApp Image 2025-06-18 at 16 29 40_8e45ca5e](https://github.com/user-attachments/assets/14fde530-d9f5-4545-9ab8-ed802e23822c)
+![Screenshot (239)](https://github.com/user-attachments/assets/624c6172-de35-456e-aafd-50ddb172f8d5)
+![Screenshot (240)](https://github.com/user-attachments/assets/662bb4c7-7902-49a4-adee-82e254b1ab88)
+
 Step 1: Calculate Weight Force
 Formula: F = m × g
 Given: m = 1.043 kg, g = 9.81 m/s²
