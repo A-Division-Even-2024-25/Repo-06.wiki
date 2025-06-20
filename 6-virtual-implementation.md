@@ -1,5 +1,5 @@
 # virtual implementation of rope walking bot 
-## 2D sketch 
+## 6.1 2D sketch 
 ![WhatsApp Image 2025-06-17 at 18 12 51_1179eee4](https://github.com/user-attachments/assets/ca7801ab-16d5-482b-a6be-1799a084b8de)
 
 ## 3D model of all parts 
