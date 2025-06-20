@@ -10,11 +10,8 @@
 ![Screenshot (205)](https://github.com/user-attachments/assets/689396a6-97bc-4ccd-ba47-dfe4055114f2)
 ![Screenshot (207)](https://github.com/user-attachments/assets/60c7d7c8-e83d-455f-a7df-8b2c4235ac61)
 ![Screenshot (208)](https://github.com/user-attachments/assets/089a6951-4f2f-462d-9a76-9ffcc71251c5)
-## 6.6 3D model assembly
-![Screenshot (200)](https://github.com/user-attachments/assets/5577b854-5d9f-4372-b7ae-6591b8a7524d)
-![Screenshot (202)](https://github.com/user-attachments/assets/12471fb8-0f07-4d7d-ac53-e2bf781bf302)
-![Screenshot (203)](https://github.com/user-attachments/assets/09a9b840-5fec-4a58-aa72-6096a62d44cb)
-## circuit diagram
+
+## 6.3 circuit diagram
 ![WhatsApp Image 2025-06-17 at 16 00 19_a8fa6b4d](https://github.com/user-attachments/assets/bab307c9-6b67-4639-9674-06e36dda481f)
 
 
@@ -46,7 +43,10 @@ Sl. No | Sprint No | Date | Part Name / Drawing | Name of the Consumables | Spec
 19 | 6 | - | - | Clamp | U | 01 | ✓ | ✓ | ✓
 20 | 6 | - | - | Clamp | D | 01 | ✓ | ✓ | ✓
 
-
+## 6.6 3D model assembly
+![Screenshot (200)](https://github.com/user-attachments/assets/5577b854-5d9f-4372-b7ae-6591b8a7524d)
+![Screenshot (202)](https://github.com/user-attachments/assets/12471fb8-0f07-4d7d-ac53-e2bf781bf302)
+![Screenshot (203)](https://github.com/user-attachments/assets/09a9b840-5fec-4a58-aa72-6096a62d44cb)
 
 
 
